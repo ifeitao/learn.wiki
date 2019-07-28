@@ -1,3 +1,3 @@
-* [[人工智能]]
-* [[学习科学]]
-* [[价值投资]]
+* [[人工智能|artificial intelligence]]
+* [[学习科学|learning science]]
+* [[价值投资|value investment]]
