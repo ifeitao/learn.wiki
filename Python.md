@@ -8,3 +8,4 @@
 * [Python数据分析](https://seancheney.gitbook.io/python-for-data-analysis-2nd/)
 * [莫凡Python](https://morvanzhou.github.io/)
 * [Python 3 Module of the Week](https://pymotw.com/3/)
+* [A Curious Course on Coroutines and Concurrency](http://www.dabeaz.com/coroutines/)
