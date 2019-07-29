@@ -1,1 +1,6 @@
-[[机器学习|machine learning]]
+人工智能是[[计算机科学与技术|computer science and technology]]中的显学。
+
+
+人工智能的软件也需要通过编程实现，[[编程语言|programming language]]的基础非常重要，学了点人工智能但连基本的算法都写不好，是不合格的。人工智能工程师首先应该是个好的软件工程师。
+
+人工智能有诸多技术路线与研究方向，[[机器学习|machine learning]]可能是目前(2019年)最成功的技术路线。
