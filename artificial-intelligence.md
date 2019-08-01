@@ -18,9 +18,11 @@
 * [Information Theory, Pattern Recognition, and Neural Networks](http://www.inference.org.uk/itprnn_lectures/)
 
 
-样例：
+demo：
 
 * [musenet](https://openai.com/blog/musenet/)
+* https://www.remove.bg/
+* https://www.nvidia.com/research/inpainting/
 
 数据集
 * https://datahub.io/

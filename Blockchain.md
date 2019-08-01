@@ -12,7 +12,9 @@
 * https://www.trufflesuite.com/tutorials/
 * http://www.ethdocs.org/en/latest/
 * https://book.8btc.com/books/6/masterbitcoin2cn/_book/
+* https://ethfiddle.com/
 * http://ethdoc.cn/
 * https://learnxinyminutes.com/docs/solidity/
 * https://developer.ibm.com/tutorials/cl-blockchain-basics-intro-bluemix-trs/
 * https://github.com/ethereum/wiki/wiki/JSON-RPC
+* https://www.scuttlebutt.nz/

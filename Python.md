@@ -9,3 +9,17 @@
 * [莫凡Python](https://morvanzhou.github.io/)
 * [Python 3 Module of the Week](https://pymotw.com/3/)
 * [A Curious Course on Coroutines and Concurrency](http://www.dabeaz.com/coroutines/)
+* https://elitedatascience.com/python-seaborn-tutorial
+
+调试工具
+* https://github.com/cool-RR/PySnooper
+
+UI
+* https://kivy.org/
+* https://www.gitbook.com/book/cycleuser/kivy-guide-chinese
+
+其它
+* https://www.pythonanywhere.com/
+* https://turi.com/
+* https://github.com/Zulko/moviepy
+* https://github.com/houtianze/bypy

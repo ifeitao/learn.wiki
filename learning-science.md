@@ -12,3 +12,8 @@
 神奇的课程
 * [Introduction to Dynamical Systems and Chaos ](https://www.complexityexplorer.org/courses/71-introduction-to-dynamical-systems-and-chaos-fall-2017)
 * [费曼物理学讲义](http://www.feynmanlectures.caltech.edu/)
+
+[[学习工具|learning tools]]
+
+认知 
+* [政治图谱](http://www.politiscales.net/zh_CN/results/?b0=60&b1=24&j1=33&j0=38&t1=45&t0=10&p0=12&p1=57&s1=19&s0=48&c1=52&c0=19&m0=43&m1=36&e0=10&e1=50&prag=100&femi=19&anar=100)
