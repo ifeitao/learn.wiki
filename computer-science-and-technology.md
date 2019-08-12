@@ -13,3 +13,4 @@
 * [云计算](https://www.coursera.org/specializations/cloud-computing)
 * [[前端|front end]]
 * [[区块链|blockchain]]
+* [[计算机视觉|Computer Vision]]
