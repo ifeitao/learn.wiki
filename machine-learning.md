@@ -16,7 +16,7 @@
 
 ## 课程列表
 * https://www.coursera.org/specializations/machine-learning
-* [李宏毅2019](http://speech.ee.ntu.edu.tw/~tlkagk/courses_ML19.html) [video bilibili](https://www.bilibili.com/video/av46561029/?p=32)
+* [李宏毅2019](http://speech.ee.ntu.edu.tw/~tlkagk/courses_ML19.html) [video bilibili](https://www.bilibili.com/video/av48285039/)
 * http://cs229.stanford.edu/
 * https://cn.udacity.com/course/machine-learning--ud262
 * http://ciml.info/
@@ -25,8 +25,10 @@
 
 好的在线教程：
 * https://pytorch.org/tutorials/
+* [LIS-YNP (Life Is Short-You Need Pytorch)](https://github.com/Eurus-Holmes/LIS-YNP)
 * https://www.fast.ai/
 * https://www.kaggle.com/learn/overview
+* https://jalammar.github.io/
 
 细分领域
 * [[深度学习|deep learning]]

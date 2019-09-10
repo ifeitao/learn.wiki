@@ -23,3 +23,7 @@ UI
 * https://turi.com/
 * https://github.com/Zulko/moviepy
 * https://github.com/houtianze/bypy
+
+有用的库
+* https://github.com/giampaolo/psutil  进程和系统监控
+* http://zulko.github.io/moviepy/index.html 视频处理

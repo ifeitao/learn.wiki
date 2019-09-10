@@ -5,3 +5,4 @@
 * [数学文化](http://www.global-sci.org/mc/)
 * [数学乐](https://www.shuxuele.com/index.html)
 * https://mathschallenge.net/
+* [几何原本](https://www.c82.net/euclid/)
