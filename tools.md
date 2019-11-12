@@ -18,7 +18,10 @@ app
 * https://mysterium.network/
 * https://github.com/ginuerzh/gost
 * https://github.com/snooda/net-speeder
-
+* https://github.com/trailofbits/algo
+* https://github.com/StreisandEffect/streisand
+* https://github.com/haoel/haoel.github.io#33-%E7%94%A8-gost-%E8%AE%BE%E7%BD%AE-https-%E6%9C%8D%E5%8A%A1
+* https://github.com/xuxiaodong/v2ray-for-ansible
 
 安全
 * https://flowerpassword.com/
@@ -28,6 +31,9 @@ app
 文本编辑
 * https://casual-effects.com/markdeep/
 * https://github.com/zadam/trilium
+
+流程图
+* https://github.com/jgraph/drawio
 
 信息获取
 * https://blogtrottr.com/
@@ -61,3 +67,15 @@ app
 
 旅行
 * https://traveladapter.xyz/
+
+数据
+* https://github.com/ricklamers/gridstudio
+
+图片合成
+* https://imagemagick.org/
+
+视频处理
+* https://ffmpeg.org/
+
+代码运行
+* https://code.labstack.com/

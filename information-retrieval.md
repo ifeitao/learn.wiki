@@ -17,3 +17,4 @@
 * http://apprenticealf.wordpress.com/2012/09/10/drm-removal-tools-for-ebooks/
 * https://www.clippings.io/
 * http://finelybook.com/
+* https://github.com/ruanyf/free-books

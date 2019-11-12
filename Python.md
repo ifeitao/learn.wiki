@@ -10,6 +10,8 @@
 * [Python 3 Module of the Week](https://pymotw.com/3/)
 * [A Curious Course on Coroutines and Concurrency](http://www.dabeaz.com/coroutines/)
 * https://elitedatascience.com/python-seaborn-tutorial
+* [不超过500行的代码示例](https://github.com/aosabook/500lines)
+* https://www.learnpython.org/
 
 调试工具
 * https://github.com/cool-RR/PySnooper
@@ -27,3 +29,9 @@ UI
 有用的库
 * https://github.com/giampaolo/psutil  进程和系统监控
 * http://zulko.github.io/moviepy/index.html 视频处理
+* https://github.com/youfou/wxpy 微信
+* http://docs.wand-py.org/en/latest/  [ImageMagick binding]
+* https://github.com/Mckinsey666/bullet 命令行提示工具
+* https://github.com/JacksonWuxs/DaPy 数据分析
+* https://pypi.org/project/smart-open/ 多种协议的文件地址读写
+* https://github.com/Breakthrough/PySceneDetect 视频剪辑

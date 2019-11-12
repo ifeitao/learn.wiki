@@ -5,6 +5,9 @@
 
 人工智能有诸多技术路线与研究方向，[[机器学习|machine learning]]可能是目前(2019年)最成功的技术路线。
 
+课程
+* https://github.com/microsoft/ai-edu
+
 牛人：
 * [Peter Norvig](http://norvig.com/)
 * [Hung-yi Lee](http://speech.ee.ntu.edu.tw/~tlkagk/courses_MLDS17.html)
@@ -18,11 +21,13 @@
 * [Information Theory, Pattern Recognition, and Neural Networks](http://www.inference.org.uk/itprnn_lectures/)
 
 
-demo：
+有趣的应用：
 
 * [musenet](https://openai.com/blog/musenet/)
 * https://www.remove.bg/
 * https://www.nvidia.com/research/inpainting/
+* [声音克隆](https://github.com/CorentinJ/Real-Time-Voice-Cloning)
+* [星际争霸](https://github.com/deepmind/pysc2)
 
 数据集
 * https://datahub.io/

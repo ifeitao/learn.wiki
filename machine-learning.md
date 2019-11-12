@@ -21,7 +21,7 @@
 * https://cn.udacity.com/course/machine-learning--ud262
 * http://ciml.info/
 * https://web.stanford.edu/class/cs230/
-
+* https://mlcourse.ai/ [中文版](https://www.shiyanlou.com/courses/1283)
 
 好的在线教程：
 * https://pytorch.org/tutorials/
@@ -29,9 +29,11 @@
 * https://www.fast.ai/
 * https://www.kaggle.com/learn/overview
 * https://jalammar.github.io/
+* http://www.ai-start.com/
 
 细分领域
 * [[深度学习|deep learning]]
 * [[强化学习|Reinforcement Learning]]
 * [[推荐系统|recommender systems]]
 * [[自然语言处理|NLP]]
+* [[计算机视觉|CV]]

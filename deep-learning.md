@@ -4,6 +4,7 @@
 * http://neuralnetworksanddeeplearning.com/
 * http://cs231n.github.io/
 * [CS 20: Tensorflow for Deep Learning Research](https://web.stanford.edu/class/cs20si/)
+* https://nndl.github.io
 
 
 深度学习教材
@@ -11,6 +12,11 @@
 * http://neuralnetworksanddeeplearning.com/index.html
 * [花书](http://www.deeplearningbook.org/) [中文版](https://github.com/exacity/deeplearningbook-chinese)
 * [动手学深度学习](https://zh.d2l.ai/) [PyTorch版](https://github.com/ShusenTang/Dive-into-DL-PyTorch)
+
+示例
+* https://github.com/aymericdamien/TensorFlow-Examples
+* https://github.com/yunjey/pytorch-tutorial
+* https://github.com/erhwenkuo/deep-learning-with-keras-notebooks
 
 
 Attention, Transformer
@@ -20,3 +26,9 @@ Attention, Transformer
 * [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)
 * [The Annotated Transformer](http://nlp.seas.harvard.edu/2018/04/03/attention.html)
 * [keras-transformer](https://pypi.org/project/keras-transformer/)
+
+深度神经进化
+* https://github.com/uber-research/deep-neuroevolution
+
+有用的库
+* https://github.com/MisaOgura/flashtorch 神经网络可视化(pytorch)

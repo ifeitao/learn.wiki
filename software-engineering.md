@@ -6,3 +6,8 @@
 版本管理
 * https://gitignore.io/
 * https://semver.org/lang/zh-CN/
+
+架构
+
+任务队列
+* https://github.com/beanstalkd/beanstalkd

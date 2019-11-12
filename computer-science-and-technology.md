@@ -15,3 +15,6 @@
 * [[区块链|blockchain]]
 * [[计算机视觉|Computer Vision]]
 * [[运维|ops]] 
+
+培养计划
+* https://github.com/JustFollowUs/CS_MUST

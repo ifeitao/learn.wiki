@@ -17,3 +17,7 @@ WebAssembly
 
 图形库
 * https://skia.org/index_zh
+
+vue
+* https://zh.nuxtjs.org/
+* https://vuetifyjs.com/zh-Hans/
