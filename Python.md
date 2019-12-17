@@ -33,5 +33,12 @@ UI
 * http://docs.wand-py.org/en/latest/  [ImageMagick binding]
 * https://github.com/Mckinsey666/bullet 命令行提示工具
 * https://github.com/JacksonWuxs/DaPy 数据分析
+* https://github.com/pandas-profiling/pandas-profiling 数据分析
 * https://pypi.org/project/smart-open/ 多种协议的文件地址读写
 * https://github.com/Breakthrough/PySceneDetect 视频剪辑
+* https://github.com/Qix-/better-exceptions 异常
+* https://pypi.org/project/clipspy/ 专家系统
+* https://github.com/buguroo/pyknow/ 专家系统
+
+有趣的应用
+* https://www.makeartwithpython.com/book/

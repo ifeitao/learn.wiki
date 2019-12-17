@@ -24,7 +24,7 @@
 语言培训：
 * https://www.codecademy.com/
 * https://www.pluralsight.com/
-
+* https://edabit.com/
 
 主要面向面试：
 * https://leetcode-cn.com/
@@ -33,6 +33,7 @@
 * https://www.hackerrank.com/
 * https://app.codility.com/programmers/
 * https://www.nowcoder.com/
+* https://app.codility.com/programmers/
 主要面向信息学竞赛：
 * https://www.luogu.org/
 * http://codeforces.com/

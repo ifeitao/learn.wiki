@@ -26,6 +26,7 @@ Attention, Transformer
 * [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)
 * [The Annotated Transformer](http://nlp.seas.harvard.edu/2018/04/03/attention.html)
 * [keras-transformer](https://pypi.org/project/keras-transformer/)
+* https://kexue.fm/archives/4765
 
 深度神经进化
 * https://github.com/uber-research/deep-neuroevolution

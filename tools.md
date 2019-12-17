@@ -1,4 +1,5 @@
 windows
+* https://amazing-apps.gitbook.io/windows-apps-that-amaze-us/zh-cn
 * http://www.wepe.com.cn/
 * https://chocolatey.org/
 * http://msdn.itellyou.cn/
@@ -22,6 +23,7 @@ app
 * https://github.com/StreisandEffect/streisand
 * https://github.com/haoel/haoel.github.io#33-%E7%94%A8-gost-%E8%AE%BE%E7%BD%AE-https-%E6%9C%8D%E5%8A%A1
 * https://github.com/xuxiaodong/v2ray-for-ansible
+* https://github.com/ginuerzh/gost
 
 安全
 * https://flowerpassword.com/
@@ -64,6 +66,7 @@ app
 * https://uzer.me/
 * https://www.ipip.net/
 * https://www.wolframalpha.com/
+* http://www.globalrichlist.com/
 
 旅行
 * https://traveladapter.xyz/

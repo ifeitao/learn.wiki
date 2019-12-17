@@ -28,6 +28,7 @@
 * https://www.nvidia.com/research/inpainting/
 * [声音克隆](https://github.com/CorentinJ/Real-Time-Voice-Cloning)
 * [星际争霸](https://github.com/deepmind/pysc2)
+* [Population Based Training of Neural Network implemented in Keras.](https://github.com/fediazgon/pbt-keras)
 
 数据集
 * https://datahub.io/
