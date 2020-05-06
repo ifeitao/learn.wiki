@@ -22,7 +22,7 @@
 * http://ciml.info/
 * https://web.stanford.edu/class/cs230/
 * https://mlcourse.ai/ [中文版](https://www.shiyanlou.com/courses/1283)
-* https://www.coursera.org/learn/machine-learning  [python版作业](https://github.com/mstampfer/Coursera-Stanford-ML-Python)
+* https://www.coursera.org/learn/machine-learning  [python版作业](https://github.com/mstampfer/Coursera-Stanford-ML-Python)  [笔记](https://github.com/halfrost/Halfrost-Field/tree/master/contents/Machine_Learning)
 
 好的在线教程：
 * https://pytorch.org/tutorials/

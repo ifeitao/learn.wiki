@@ -5,6 +5,10 @@ windows
 * http://msdn.itellyou.cn/
 * https://ninite.com/
 * https://www.nirsoft.net/
+* https://joplinapp.org/ 笔记软件 印象笔记替代
+* https://github.com/hackjutsu/Lepton  gist管理软件
+* https://www.basiccat.org/zh/  翻译辅助软件
+* https://obsproject.com/ 屏幕录制
 
 linux
 * https://guacamole.apache.org/

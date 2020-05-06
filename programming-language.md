@@ -1,6 +1,7 @@
 # 编程语言
 
 编程语言列表：
+
 * [[BASIC]]
 * [[C语言|C programming language]]
 * [[C++|c plus plus]]
@@ -47,4 +48,4 @@
 * [计算机程序设计 Peter Norvig](https://cn.udacity.com/course/design-of-computer-programs--cs212)
 * [Functional Programming in Scala](https://www.coursera.org/specializations/scala)
 * https://composingprograms.com/
-* [SCIP](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/) [Learning-SICP](https://github.com/DeathKing/Learning-SICP)
+* [SCIP](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/) [Learning-SICP](https://github.com/DeathKing/Learning-SICP) [sicp](https://sarabander.github.io/sicp/)  [isicp](http://www.xuanji.li/isicp/)  
